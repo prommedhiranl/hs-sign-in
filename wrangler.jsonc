@@ -1,0 +1,22 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "hs-wm-sign-in",
+  "main": "src/index.ts",
+  "compatibility_date": "2025-06-01",
+
+  // Cron 使用 UTC 时间。下面这条 = 每天 16:05 UTC = 北京时间 00:05
+  // 想改时间就改这里，例如北京时间 08:00 -> "0 0 * * *"
+  "triggers": {
+    "crons": ["5 16 * * *"],
+  },
+
+  "observability": {
+    "enabled": true,
+  },
+
+  // 非敏感配置放这里；敏感信息（ACCOUNTS / WEBHOOK_SECRET / TRIGGER_TOKEN）用 secret 设置
+  "vars": {
+    // 把 <你的子域> 换成你自己的 workers.dev 子域
+    "WEBHOOK_URL": "https://qbot.yoshi.eu.org/webhook",
+  },
+}

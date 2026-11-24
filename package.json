@@ -1,0 +1,17 @@
+{
+  "name": "hs-wm-sign-in",
+  "version": "1.0.0",
+  "private": true,
+  "description": "惠省 (huisheng8.com) 每日自动签到，通过 Cloudflare Workers Cron 触发并推送 Webhook",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "tail": "wrangler tail",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261123.1",
+    "typescript": "^5.7.2",
+    "wrangler": "^4.0.0"
+  }
+}

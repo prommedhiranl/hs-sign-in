@@ -1,0 +1,10 @@
+node_modules/
+.wrangler/
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+dist/
+*.log
+
+# 本地抓包文件，可能包含账号 token，不要提交
+*.http
